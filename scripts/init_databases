@@ -1,0 +1,28 @@
+/*
+=============================================================
+Create Database for each layer (Bronze, Silver, Gold)
+=============================================================
+Script Purpose:
+    This script creates 3 new databases named 'Bronze','Silver','Gold' after checking if it already exists.
+    If the database exists, it is dropped and recreated.
+
+WARNING:
+    Running this script will drop the entire databases if they exists.
+    All data in the databases will be permanently deleted. Proceed with caution
+    and ensure you have proper backups before running this script.
+*/
+
+-- Drop database bronze if it already exists
+DROP DATABASE IF EXISTS bronze;
+-- Create the new database
+CREATE DATABASE bronze;
+
+-- Drop database silver if it already exists
+DROP DATABASE IF EXISTS silver;
+-- Create the new database
+CREATE DATABASE silver;
+
+-- Drop database gold if it already exists
+DROP DATABASE IF EXISTS gold;
+-- Create the new database
+CREATE DATABASE gold;
